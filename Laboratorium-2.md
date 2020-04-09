@@ -17,7 +17,7 @@ Zadanie wymaga stworzenia dwóch wersji robota: z zablokowanymi oraz ruchomymi s
 2. Uruchomić w terminalu komendę `. ~/catkin_ws/devel/setup.bash` żeby dodać przestrzeń roboczą do środowiska ROS
 3. Uruchomić w terminalu w katalogu `~/catkin_ws/` komendę `catkin_make`
 4. Uruchomić w terminalu komendę `roscore`
-5. Z poziomu katalogu `urdf_steer` uruchomić w terminalu komendę `roslaunch launch/display.launch model:=urdf/robot.urdf` do uruchomienia nieruchomego robota lub `roslaunch launch/display.launch model:=urdf/movable_robot.urdf` do uruchomienia ruchomego robota.
+5. Z poziomu katalogu `urdf_steer` uruchomić w terminalu komendę `roslaunch launch/display.launch model:=urdf/robot.urdf` do uruchomienia nieruchomego robota lub `roslaunch launch/display.launch model:=urdf/robot_movable.urdf` do uruchomienia ruchomego robota.
 
 ## Zmiana długości parametrów
 Domyślnie wizualizowany jest robot o długościach członów równych 1. Nasze rozwiązanie przewiduje jednak zmianę długości członów poprzez serwer parametrów. W tym celu należy:
