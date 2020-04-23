@@ -24,7 +24,7 @@ Rozwinięcie systemu z poprzedniego laboratorium. Stworzenie węzła, który bę
 5. Wywołać`roslaunch lab3 nodes.launch model:=robot_movable.urdf` żeby wyświetlić robota.
 
 ## Zmiana długości parametrów
-Domyślnie wizualizowany jest robot o długościach członów równych kolejno 0,7 i 1. W celu zmiany długości członów należy zmienić wartości parametrów `dlugosc1` oraz `dlugosc2` w pliku **rviz.launch**.
+Domyślnie wizualizowany jest robot o długościach członów równych kolejno 0,7 i 1. Długości członów są zapisywane do serwera parametrów za pomocą pliku **rviz.launch**. W celu zmiany długości członów należy zmienić wartości parametrów `dlugosc1` oraz `dlugosc2` w tym pliku.
 
 ## Ograniczenia ruchu stawów
 W pliku restrictions.json znajdują się wartości liczbowe ograniczające ruchy stawów. Jeżeli robot wyjdzie poza te ograniczenia, to w konsoli wyświetli się odpowiedni komunikat, a węzły NONKDL_DKIN i KDL_DKIN będą publikowały pozycję końcówki zgodnie z zadanymi ograniczeniami nie zważając na pozycję robota.
