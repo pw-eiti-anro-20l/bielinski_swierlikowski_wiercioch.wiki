@@ -30,9 +30,14 @@ Domyślnie wizualizowany jest robot o długościach członów równych kolejno 0
 W pliku restrictions.json znajdują się wartości liczbowe ograniczające ruchy stawów. Jeżeli robot wyjdzie poza te ograniczenia, to w konsoli wyświetli się odpowiedni komunikat, a węzły NONKDL_DKIN i KDL_DKIN będą publikowały pozycję końcówki zgodnie z zadanymi ograniczeniami nie zważając na pozycję robota.
 
 ## Graf:
-![image2](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/rosgraph3.png)
+![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/rosgraph3.svg "graf")
+Gdyby obraz powyżej nie ładował się poprawnie (w naszym repozytorium ładuje się poprawnie):
+https://github.com/MalinowyKulebiaczek/ANRO/blob/master/rosgraph3.svg
+
 
 ## Procedura testowania:
-Program został pomyślnie przetestowany. Pozycje końcówki manipulatora są zgodne zarówno dla węzła z użyciem KDL jak i dla węzła bez KDL. Potwierdza to wizualizacja w RVIZ oraz poniższy graf, na którym przebiegi NoKdlAxes pokrywają przebiegi KdlAxes.
+Program został pomyślnie przetestowany. Pozycje końcówki manipulatora są zgodne zarówno dla węzła z użyciem KDL jak i dla węzła bez KDL.
 
-![image3](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/plo3.png)
+![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/plo3.png "graf")
+Gdyby obraz powyżej nie ładował się poprawnie (w naszym repozytorium ładuje się poprawnie):
+https://github.com/MalinowyKulebiaczek/ANRO/blob/master/plo3.png
