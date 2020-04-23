@@ -33,6 +33,6 @@ W pliku restrictions.json znajdują się wartości liczbowe ograniczające ruchy
 ![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/rosgraph3.svg "graf")
 
 ## Procedura testowania:
-Program został pomyślnie przetestowany. Pozycje końcówki manipulatora są zgodne zarówno dla węzła z użyciem KDL jak i dla węzła bez KDL.
+Program został pomyślnie przetestowany. Pozycje końcówki manipulatora są zgodne zarówno dla węzła z użyciem KDL jak i dla węzła bez KDL. Potwierdza to zarówno wizualizacja w RVIZ, jak i poniższy graf, na którym przebiegi NoKdlAxes pokrywają pozycje KdlAxes.
 
 ![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/plo3.png "graf")
