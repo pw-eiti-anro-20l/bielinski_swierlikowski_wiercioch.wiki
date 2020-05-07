@@ -34,12 +34,12 @@ Wykonać dwa pierwsze punkty z poradnika powyżej, jeśli program RVIZ oraz plik
 2. Terminal: Wywołać komendę `rosservice call /oint -- tx ty tz rx ry rz time`, gdzie zamiast `tx ty tz` należy wpisać końcowe położenie układu, a zamiast `rx ry rz` jego orientację. Argument `time` ma taką samą rolę jak w przypadku _jint_.
 
 ## Wizualizacja:
-![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/lab4/img/lab4.png "viz")
-![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/lab4/img/lab4_2.png "viz2")
+![alt text](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/blob/master/lab4/img/lab4.png "viz")
+![alt text](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/blob/master/lab4/img/lab4_2.png "viz2")
 
 ## Graf:
-![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/lab4/img/jint_lab4.svg "graf")
-![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/lab4/img/oint_lab4.svg "graf2")
+![alt text](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/blob/master/lab4/img/jint_lab4.svg "graf")
+![alt text](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/blob/master/lab4/img/oint_lab4.svg "graf2")
 
 ## Przebiegi:
-![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/lab4/img/oint_plot.png "asdf")
+![alt text](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/blob/master/lab4/img/oint_plot.png "asdf")
