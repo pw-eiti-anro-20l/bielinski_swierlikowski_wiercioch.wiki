@@ -30,18 +30,13 @@ Rozwinięcie systemu z poprzedniego laboratorium. Stworzenie węzła IKIN rozwi�
 W przypadku, kiedy zadane położenie końcówki jest niemożliwe do osiągnięcia, węzeł `IKIN` nie publikuje nowego położenia oraz sygnalizuje błąd odpowiednimi komunikatami w ROS log. Przykładowy komunikat wygląda następująco:
 ![alt text](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/blob/master/lab5/img/lab5_bledy.png "bledy")
 
-## Poradnik uruchomienia interpolacji trajektorii układu niezależnego od robota:
-Wykonać dwa pierwsze punkty z poradnika powyżej, jeśli program RVIZ oraz plik nodes.launch z odpowiednimi argumentami nie zostały wcześniej włączone. Następnie należy wykonać poniższe kroki.
-1. Terminal: Uruchomić oint.py za pomocą komendy `rosrun lab4 oint.py`
-2. Terminal: Wywołać komendę `rosservice call /oint -- tx ty tz rx ry rz time`, gdzie zamiast `tx ty tz` należy wpisać końcowe położenie układu, a zamiast `rx ry rz` jego orientację. Argument `time` ma taką samą rolę jak w przypadku _jint_.
-
 ## Wizualizacja:
-![alt text](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/blob/master/lab4/img/lab4.png "viz")
-![alt text](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/blob/master/lab4/img/lab4_2.png "viz2")
+![alt text](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/blob/master/lab5/img/lab5_elipsa.png "elipsa")
+![alt text](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/blob/master/lab5/img/lab5_kwadrat.png "prostokat")
 
 ## Graf:
-![alt text](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/blob/master/lab4/img/jint_lab4.svg "graf")
-![alt text](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/blob/master/lab4/img/oint_lab4.svg "graf2")
+![alt text](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/blob/master/lab5/img/lab5_graph.png "graf")
 
 ## Przebiegi:
-![alt text](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/blob/master/lab4/img/oint_plot.png "asdf")
+Poniżej przedstawiono przebieg pozycji końcówki manipulatora. Jak widać końcowe wartości zgadzają się z wartościami podanymi w terminalu, tj. x=1.2, y=0.3, z=0.9.
+![alt text](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/blob/master/lab5/img/lab5_rqt_plot.png "asdf")
