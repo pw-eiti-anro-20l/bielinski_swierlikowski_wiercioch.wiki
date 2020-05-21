@@ -1,32 +1,34 @@
 # Labolatorium 5
 
 ## Cel:
-Rozwinięcie systemu z poprzedniego laboratorium. Stworzenie węzła _jint_ interpolującego trajektorię w przestrzeni konfiguracyjnej oraz węzła _oint_, który generuje, poprzez interpolację, pozycje pewnego układu w przestrzeni operacyjnej.
-
+Rozwinięcie systemu z poprzedniego laboratorium. Stworzenie węzła IKIN rozwiązującego kinematykę odwrotną manipulatora, nad którym dotychczas pracowaliśmy.
 
 
 ## Nowe stworzone pliki
-* **jint.py** - skrypt interpolujący trajektorię robota w przestrzeni konfiguracyjnej
-* **oint.py** - skrypt interpolujący trajektorię niezależnego od robota układu w przestrzeni konfiguracyjnej
-* **Jint.srv** - plik _service_ określający struktury wykorzystywane do komunikacji przy interpolacji ruchu robota
-* **Jint.srv** - plik _service_ określający struktury wykorzystywane do komunikacji przy interpolacji ruchu układu niezależnego od robota
-* **drawTrajJint.py** - skrypt zapamiętujący trajektorię robota, aby można ją było zwizualizować w programie RVIZ
-* **drawTrajOint.py** - skrypt zapamiętujący trajektorię układu niezależnego od robota, aby można ją było zwizualizować w programie RVIZ
-* **initial.py** - skrypt wywołujący pierwszą usługę jint
+* **ikin.py** - skrypt rozwiązujący kinematykę odwrotną robota
+* **oint_cmd_rect.py** - skrypt zadający ruch końcówki po prostokącie
+* **oint_cmd_ellipse.py** - skrypt zadający ruch końcówki po elipsie
+* **drawTrajOint.py** - skrypt zapamiętujący trajektorię robota, aby można ją było zwizualizować w programie RVIZ
 
+## Zmodyfikowane pliki
+* **nodes.launch** - plik uruchamiający węzły:  robot_state_publisher, oint oraz IKIN. Poprzednia wersja tego pliku nie uruchamiała węzłów oint oraz IKIN. Zostało to zmienione, aby nie musieć ich włączać w osobnych terminalach. Dodatkowo ustawiono domyślny argument _model_ tak, aby domyślnie był włączany ruchomy model robota.
 
 ## Przygotowanie środowiska
-1. Umieścić folder w katalogu catkin z projektami 
+1. Umieścić folder `lab5` w katalogu catkin z projektami 
 2. Uruchomić w terminalu komendę `. ~/catkin_ws/devel/setup.bash` żeby dodać przestrzeń roboczą do środowiska ROS
 3. Uruchomić w terminalu w katalogu `~/catkin_ws/` komendę `catkin_make`
 
-## Poradnik uruchomienia interpolacji trajektorii robota:
-1. Terminal: Wywołać komendę `roslaunch lab4 rviz.launch` żeby uruchomić rviz.
-2. Terminal: Wywołać`roslaunch lab4 nodes.launch model:=robot_movable.urdf`.
-3. Terminal: Uruchomić jint.py za pomocą komendy `rosrun lab4 jint.py`
-4. Terminal: Wywołać komendę `rosservice call /jint -- j1 j2 j3 time type`, gdzie zamiast `j1 j2 j3` należy wpisać końcowe położenie stawów robota, a zamiast `time` czas, w jakim ma zostać wykonany ruch. W miejsce argumentu `type` należy wpisać `linear` lub `spline` w zależności od tego czy chcemy wykonać interpolację liniową czy krzywymi sklejanymi.
+## Poradnik uruchomienia:
+1. Terminal: Wywołać komendę `roslaunch lab5 rviz.launch` żeby uruchomić rviz.
+2. Terminal: Wywołać `roslaunch lab5 nodes.launch`.
+3. Terminal: Zadać ruch robotowi. Można to zrobić na kilka sposobów:
+   * Wywołać komendę 'rosrun lab5 oint_cmd_rect.py, aby wprawić końcówkę robota w ruch po prostokącie.
+   * Wywołać komendę 'rosrun lab5 oint_cmd_ellipse.py, aby wprawić końcówkę robota w ruch po elipsie.
+   * Wywołać komendę `rosservice call /oint -- tx ty tz rx ry rz time`, gdzie zamiast `tx ty tz` należy wpisać końcowe położenie układu, a zamiast `rx ry rz` jego orientację. W miejsce `time` czas, w jakim ma zostać wykonany ruch.
 
-Położenie robota spoza ograniczeń wyszczególnionych w pliku _restrictions.json_ oraz ujemny czas ruchu zostaną odrzucone.
+## Komunikaty błędów
+W przypadku, kiedy zadane położenie końcówki jest niemożliwe do osiągnięcia, węzeł `IKIN` nie publikuje nowego położenia oraz sygnalizuje błąd odpowiednimi komunikatami w ROS log. Przykładowy komunikat wygląda następująco:
+![alt text](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/blob/master/lab5/img/lab5_bledy.png "bledy")
 
 ## Poradnik uruchomienia interpolacji trajektorii układu niezależnego od robota:
 Wykonać dwa pierwsze punkty z poradnika powyżej, jeśli program RVIZ oraz plik nodes.launch z odpowiednimi argumentami nie zostały wcześniej włączone. Następnie należy wykonać poniższe kroki.
