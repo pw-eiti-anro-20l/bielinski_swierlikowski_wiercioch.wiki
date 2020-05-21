@@ -1,6 +1,6 @@
 # Labolatorium 5
 
-## Cel:
+## Cel
 Rozwinięcie systemu z poprzedniego laboratorium. Stworzenie węzła IKIN rozwiązującego kinematykę odwrotną manipulatora, nad którym dotychczas pracowaliśmy.
 
 
@@ -27,7 +27,7 @@ Rozwinięcie systemu z poprzedniego laboratorium. Stworzenie węzła IKIN rozwi�
    * Wywołać komendę `rosservice call /oint -- tx ty tz rx ry rz time`, gdzie zamiast `tx ty tz` należy wpisać końcowe położenie układu, a zamiast `rx ry rz` jego orientację. W miejsce `time` czas, w jakim ma zostać wykonany ruch.
 
 ## Komunikaty błędów
-W przypadku, kiedy zadane położenie końcówki jest niemożliwe do osiągnięcia, węzeł `IKIN` nie publikuje nowego położenia oraz sygnalizuje błąd odpowiednimi komunikatami w ROS log. Przykładowy komunikat wygląda następująco:
+W przypadku, kiedy zadane położenie końcówki jest niemożliwe do osiągnięcia, węzeł **IKIN** nie publikuje nowego położenia oraz sygnalizuje błąd odpowiednimi komunikatami w ROS log. Przykładowy komunikat wygląda następująco:
 ![alt text](https://github.com/pw-eiti-anro-20l/bielinski_swierlikowski_wiercioch/blob/master/lab5/img/lab5_bledy.png "bledy")
 
 ## Wizualizacja
